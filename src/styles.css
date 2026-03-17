@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --color-blackblue: #273d56;
+  --color-blacknavy: #1c2631;
+  --color-winered: #840606;
+
+  --spacing-72: 18rem;
+  --spacing-80: 20rem;
+  --spacing-84: 21rem;
+}
