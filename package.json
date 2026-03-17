@@ -1,33 +1,20 @@
 {
-  "name": "boilerplate-gulp-tailwindcss",
-  "version": "1.0.0",
-  "main": "index.js",
-  "repository": "https://github.com/SHY-KG/boilerplate-gulp-tailwindcss.git",
-  "license": "MIT",
-  "browserslist": [
-    "last 2 versions"
-  ],
-  "dependencies": {
-    "gulp-babel": "^8.0.0"
+  "name": "boilerplate-vite-tailwindcss",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ]
   },
   "devDependencies": {
-    "@babel/core": "^7.15.5",
-    "@babel/preset-env": "^7.15.4",
-    "@babel/register": "^7.15.3",
-    "del": "^6.0.0",
-    "gulp": "^4.0.2",
-    "gulp-autoprefixer": "^8.0.0",
-    "gulp-cli": "^2.3.0",
-    "gulp-csso": "^4.0.1",
-    "gulp-postcss": "^9.0.1",
-    "gulp-sass": "^5.0.0",
-    "gulp-typescript": "^6.0.0-alpha.1",
-    "gulp-uglify": "^3.0.2",
-    "node-sass": "^7.0.0",
-    "tailwindcss": "^2.2.9",
-    "typescript": "^4.4.2"
-  },
-  "scripts": {
-    "build": "gulp build"
+    "@tailwindcss/vite": "^4.2.1",
+    "tailwindcss": "^4.2.1",
+    "typescript": "^5.9.3",
+    "vite": "^8.0.0"
   }
 }
